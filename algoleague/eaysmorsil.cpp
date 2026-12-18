@@ -5,8 +5,7 @@ using namespace std;
 #define int long long
 
 signed main() {
-    int n;
-    cin >> n;
+    int n; cin >> n;
 
     int sum = 0;
     for(int i = 2; i <= n; i += 2) {

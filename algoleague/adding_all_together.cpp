@@ -19,10 +19,6 @@ signed main() {
 
     for (int i = 1; i <= n; ++i) {
         res += arr[i] * i - arr[i] * (n-i);
-
-        // for (int j = i + 1; j <= n; ++j) {
-        //     res += arr[j] - arr[i];
-        // }
     }
 
     cout << res << endl;
